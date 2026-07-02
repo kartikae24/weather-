@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather Forecast Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="weather-app">
+    <header class="app-header">
+      <div>
+        <h1>Weather Forecast Dashboard</h1>
+        
+      </div>
+
+      <div class="city-control">
+        <label for="citySelect">Choose city</label>
+        <select id="citySelect">
+          <option value="delhi">Delhi</option>
+          <option value="mumbai">Mumbai</option>
+          <option value="bangalore">Bangalore</option>
+        </select>
+      </div>
+    </header>
+
+    <section class="today-section" aria-labelledby="todayTitle">
+      <div class="section-heading">
+        <p class="eyebrow">Current Summary</p>
+        <h2 id="todayTitle">Today&apos;s Weather</h2>
+      </div>
+
+      <div class="today-card">
+        <div>
+          <p class="city-name" id="selectedCity">Delhi</p>
+          <p class="condition" id="todayCondition">Sunny</p>
+        </div>
+
+        <div class="temperature-block">
+          <span id="todayTemperature">34</span>
+          <span class="degree">&deg;C</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats-section" aria-label="Weather details">
+      <article class="stat-card">
+        <p>Average Temperature</p>
+        <strong id="avgTemperature">--&deg;C</strong>
+      </article>
+
+      <article class="stat-card">
+        <p>Humidity</p>
+        <strong id="avgHumidity">--%</strong>
+      </article>
+
+      <article class="stat-card">
+        <p>Wind Speed</p>
+        <strong id="avgWind">-- km/h</strong>
+      </article>
+    </section>
+
+    <section class="forecast-section" aria-labelledby="forecastTitle">
+      <div class="section-heading">
+        <p class="eyebrow">Generated Forecast</p>
+        <h2 id="forecastTitle">Next 7 Days</h2>
+      </div>
+
+      <div class="forecast-grid" id="forecastGrid"></div>
+    </section>
+
+    <section class="analysis-section" aria-labelledby="analysisTitle">
+      <div class="section-heading">
+        <p class="eyebrow">Simple Analysis</p>
+        <h2 id="analysisTitle">Weather Advice</h2>
+      </div>
+
+      <p class="advice-text" id="weatherAdvice">
+        Choose a city to see simple weather advice based on last month data.
+      </p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
